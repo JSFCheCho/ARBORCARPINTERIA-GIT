@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f211f">
+  <meta name="description" content="Forma & Materia: diseño de espacios desde la luz, los materiales y el oficio.">
+  <title>Forma &amp; Materia — Diseño de espacios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#mision" aria-label="Forma y Materia, ir al inicio">
+      <span class="brand__mark" aria-hidden="true"><span></span></span>
+      <span class="brand__name">Forma <i>&amp;</i> Materia</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a class="nav-link is-active" href="#mision" data-section-link="mision">Misión</a>
+      <a class="nav-link" href="#vision" data-section-link="vision">Visión</a>
+      <a class="nav-link" href="#biografia" data-section-link="biografia">Biografía</a>
+      <a class="nav-link" href="#trabajos" data-section-link="trabajos">Trabajos</a>
+      <a class="nav-link" href="#experiencias" data-section-link="experiencias">Experiencias</a>
+    </nav>
+
+    <div class="mobile-controls">
+      <span class="page-count" aria-live="polite"><span id="current-page">01</span><span class="page-count__slash">/</span>05</span>
+      <button class="menu-trigger" id="menu-trigger" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span>Menú</span><span class="menu-trigger__lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu__head">
+      <a class="brand" href="#mision" aria-label="Forma y Materia, ir al inicio">
+        <span class="brand__mark" aria-hidden="true"><span></span></span>
+        <span class="brand__name">Forma <i>&amp;</i> Materia</span>
+      </a>
+      <button class="menu-close" id="menu-close" type="button">Cerrar <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="mobile-menu__body">
+      <p class="eyebrow">Índice / cinco capítulos</p>
+      <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+        <a href="#mision" data-section-link="mision"><span>01</span>Misión</a>
+        <a href="#vision" data-section-link="vision"><span>02</span>Visión</a>
+        <a href="#biografia" data-section-link="biografia"><span>03</span>Biografía</a>
+        <a href="#trabajos" data-section-link="trabajos"><span>04</span>Trabajos</a>
+        <a href="#experiencias" data-section-link="experiencias"><span>05</span>Experiencias</a>
+      </nav>
+      <p class="mobile-menu__note">Diseño, materia y vida cotidiana.</p>
+    </div>
+  </div>
+
+  <main id="contenido">
+    <!-- 01 / Misión -->
+    <section class="chapter chapter--mission" id="mision" aria-labelledby="mission-title" data-chapter="01">
+      <div class="chapter__inner mission-layout">
+        <figure class="image-panel mission-image image-panel--large">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85"
+            alt="Interior contemporáneo con materiales naturales y luz suave" data-fallback="assets/interior-luz.svg"
+            fetchpriority="high">
+          <figcaption class="image-caption"><span class="caption-dot"></span>Fig. 01&nbsp; / &nbsp;Luz y materia</figcaption>
+        </figure>
+        <div class="chapter-copy mission-copy">
+          <p class="eyebrow">01 / 05 <span>·</span> Nuestro propósito</p>
+          <div class="fine-rule"></div>
+          <h1 class="display-title" id="mission-title">Nuestra<br>misión</h1>
+          <p class="statement">Diseñar para la<br class="desktop-break"> vida cotidiana.</p>
+          <p class="body-copy">Diseñamos espacios donde la materia, la luz y el oficio acompañan la vida real. Buscamos que cada decisión —desde la escala hasta el último detalle— tenga sentido para quienes habitan el espacio.</p>
+          <a class="next-link" href="#vision"><span>Siguiente / Visión</span><span class="arrow-down" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Visión -->
+    <section class="chapter chapter--vision" id="vision" aria-labelledby="vision-title" data-chapter="02">
+      <div class="chapter__inner vision-layout">
+        <div class="chapter-copy vision-copy">
+          <p class="eyebrow">02 / 05 <span>·</span> Hacia dónde vamos</p>
+          <div class="fine-rule"></div>
+          <h2 class="display-title" id="vision-title">Nuestra<br>visión</h2>
+          <p class="statement">Lo que permanece es lo que importa.</p>
+          <p class="body-copy">Aspiramos a crear espacios que sigan teniendo sentido con los años. El diseño, los materiales honestos y una ejecución cuidadosa permiten que cada proyecto envejezca con dignidad.</p>
+          <div class="vision-footnote">02 — Pensar a largo plazo</div>
+        </div>
+        <figure class="image-panel vision-image">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85"
+            alt="Sala serena de arquitectura contemporánea con madera y luz natural" data-fallback="assets/horizonte.svg"
+            loading="lazy">
+          <figcaption class="image-caption image-caption--light"><span class="caption-dot"></span>Fig. 02&nbsp; / &nbsp;Paisaje y horizonte</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 03 / Biografía -->
+    <section class="chapter chapter--bio" id="biografia" aria-labelledby="bio-title" data-chapter="03">
+      <div class="chapter__inner bio-layout">
+        <figure class="image-panel bio-image">
+          <img
+            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
+            alt="Detalle de un espacio interior construido con materiales cálidos" data-fallback="assets/oficio-materia.svg"
+            loading="lazy">
+          <figcaption class="image-caption image-caption--light"><span class="caption-dot"></span>Fig. 03&nbsp; / &nbsp;El oficio · imagen de referencia</figcaption>
+        </figure>
+        <div class="chapter-copy bio-copy">
+          <p class="eyebrow">03 / 05 <span>·</span> Nuestra historia</p>
+          <h2 class="display-title" id="bio-title">Todo comenzó<br>con una idea</h2>
+          <p class="body-copy">Una idea sencilla puede cambiar la manera de mirar un espacio. Forma &amp; Materia reúne diseño, sensibilidad material y cuidado por el oficio para transformar necesidades reales en lugares que se sienten propios.</p>
+          <div class="bio-signature-row">
+            <div class="bio-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p>Todo proyecto empieza por aprender a mirar.</p>
+            </div>
+            <figure class="image-panel bio-detail-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=700&q=85"
+                alt="Detalle de madera natural y superficies de un interior" data-fallback="assets/roble-detalle.svg"
+                loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Trabajos -->
+    <section class="chapter chapter--work" id="trabajos" aria-labelledby="work-title" data-chapter="04">
+      <div class="chapter__inner work-layout">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">04 / 05 <span>·</span> Nuestro trabajo</p>
+            <h2 class="display-title" id="work-title">Lo que hacemos</h2>
+          </div>
+          <p class="work-intro">Una selección visual para explorar cómo dialogan la luz, la escala y los materiales en cada espacio.</p>
+        </div>
+        <div class="work-gallery" aria-label="Selección de proyectos de muestra">
+          <article class="work-card work-card--feature">
+            <figure class="image-panel">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Sala de estar de líneas limpias y materiales naturales" data-fallback="assets/interior-luz.svg" loading="lazy">
+            </figure>
+            <div class="work-card__caption"><h3>Sala de estar</h3><p>Interiorismo</p></div>
+          </article>
+          <article class="work-card work-card--small work-card--walnut">
+            <figure class="image-panel">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Estudio con mobiliario en madera oscura" data-fallback="assets/estudio-nogal.svg" loading="lazy">
+            </figure>
+            <div class="work-card__caption"><h3>Estudio en nogal</h3><p>Espacio de trabajo</p></div>
+          </article>
+          <article class="work-card work-card--small work-card--oak">
+            <figure class="image-panel">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Encuentro de texturas y superficies en un interior" data-fallback="assets/roble-detalle.svg" loading="lazy">
+            </figure>
+            <div class="work-card__caption"><h3>Encuentro en roble</h3><p>Detalle constructivo</p></div>
+          </article>
+          <article class="work-card work-card--wide">
+            <figure class="image-panel">
+              <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1400&q=85" alt="Cocina abierta de diseño contemporáneo" data-fallback="assets/cocina-abierta.svg" loading="lazy">
+            </figure>
+            <div class="work-card__caption"><h3>Cocina abierta</h3><p>Diseño integral</p></div>
+          </article>
+        </div>
+        <p class="sample-note">Imágenes y nombres de proyectos de carácter ilustrativo · Sustituir por el portafolio real.</p>
+      </div>
+    </section>
+
+    <!-- 05 / Experiencias -->
+    <section class="chapter chapter--experience" id="experiencias" aria-labelledby="experience-title" data-chapter="05">
+      <div class="chapter__inner experience-layout">
+        <div class="experience-main">
+          <div class="experience-heading">
+            <div>
+              <p class="eyebrow">05 / 05 <span>·</span> La voz de nuestros clientes</p>
+              <h2 class="display-title" id="experience-title">Las historias detrás<br>de cada experiencia</h2>
+            </div>
+            <p class="experience-label">Citas de muestra</p>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial testimonial--featured">
+              <blockquote>«Lo mejor fue descubrir que el espacio podía sentirse tan nuestro.»</blockquote>
+              <figcaption>[Cliente] <span>/</span> [Proyecto]</figcaption>
+            </figure>
+            <div class="testimonial-stack">
+              <figure class="testimonial">
+                <blockquote>«Cada decisión tenía sentido.»</blockquote>
+                <figcaption>[Cliente] <span>/</span> [Proyecto]</figcaption>
+              </figure>
+              <figure class="testimonial">
+                <blockquote>«El proceso fue tan cuidado como el resultado.»</blockquote>
+                <figcaption>[Cliente] <span>/</span> [Proyecto]</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p class="sample-note sample-note--experience">Testimonios de ejemplo · Reemplazar por citas autorizadas.</p>
+        </div>
+        <footer class="site-footer">
+          <a class="brand brand--footer" href="#mision" aria-label="Forma y Materia, volver al inicio">
+            <span class="brand__mark" aria-hidden="true"><span></span></span>
+            <span class="brand__name">Forma <i>&amp;</i> Materia</span>
+          </a>
+          <nav class="footer-nav" aria-label="Navegación del pie de página">
+            <a href="#mision">Misión</a><a href="#vision">Visión</a><a href="#biografia">Biografía</a><a href="#trabajos">Trabajos</a><a href="#experiencias">Experiencias</a>
+          </nav>
+          <a class="footer-contact" href="mailto:contacto@tudominio.com">[Contacto]</a>
+          <div class="footer-bottom"><span>© <span id="year">2026</span> [Empresa]. Derechos reservados.</span><span>Propuesta conceptual</span></div>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
