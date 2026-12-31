@@ -614,3 +614,23 @@ body:not(.js-ready) .video-panel .image-caption { bottom: 48px; }
   .stack-ready .chapter { position: relative; top: auto; box-shadow: none; }
   .chapter.is-visible .image-panel img { transform: none; }
 }
+
+
+@media (max-width: 900px) {
+  .experience-layout {
+    min-height: calc(
+      (var(--viewport-height) - var(--header-height)) * 1.1
+    );
+
+    grid-template-rows: minmax(0, 1fr) minmax(145px, auto);
+  }
+
+  .experience-main {
+    padding-top: 22px;
+  }
+
+  .testimonial-grid {
+    flex: 1 0 auto;
+    padding-bottom: 20px;
+  }
+}
