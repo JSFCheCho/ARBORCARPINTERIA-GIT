@@ -207,7 +207,7 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
   letter-spacing: -.035em;
   line-height: 1.13;
 }
-.body-copy { max-width: 43ch; color: var(--muted); font-size: 17px; font-weight: 400; line-height: 1.65; }
+.body-copy { max-width: 43ch; color: var(--muted); font-size: 19px; font-weight: 400; line-height: 1.65; }
 .next-link {
   display: flex;
   align-items: center;
