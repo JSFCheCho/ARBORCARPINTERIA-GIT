@@ -529,4 +529,36 @@
   if (initialHashPending) {
     requestAnimationFrame(restoreHash);
   }
+
+  // Trabajos: alinea cada texto con el borde izquierdo de su foto.
+  document.querySelectorAll('.work-card').forEach(card => {
+    const image = card.querySelector('img');
+    const caption = card.querySelector('.work-card__caption');
+
+    if (!image || !caption) return;
+
+    const alignCaption = () => {
+      const { naturalWidth, naturalHeight, clientWidth, clientHeight } = image;
+
+      if (!naturalWidth || !clientWidth) return;
+
+      const scale = Math.min(
+        clientWidth / naturalWidth,
+        clientHeight / naturalHeight
+      );
+
+      caption.style.paddingLeft =
+        `${Math.max(0, (clientWidth - naturalWidth * scale) / 2)}px`;
+    };
+
+    image.addEventListener('load', alignCaption);
+
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(alignCaption).observe(image);
+    } else {
+      window.addEventListener('resize', alignCaption);
+    }
+
+    alignCaption();
+  });
 })();
