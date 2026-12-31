@@ -330,7 +330,7 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
 }
 
 @media (max-width: 900px) {
-  :root { --header-height: 64px; --gutter: 20px; }
+  :root { --header-height: 64px; --gutter: 20px; --viewport-height: 100svh; }
   html { scroll-snap-type: none; }
   .site-header { padding: 0 20px; }
   .brand__name { font-size: 23px; }
