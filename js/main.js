@@ -262,6 +262,27 @@
     }
   });
 
+
+  document.querySelectorAll('a[data-email]').forEach(link => {
+    const email = link.dataset.email;
+    const gmailWeb =
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`;
+    const agent = navigator.userAgent;
+
+    if (/Android/i.test(agent)) {
+      link.href =
+        `intent:${email}#Intent;scheme=mailto;package=com.google.android.gm;` +
+        `S.browser_fallback_url=${encodeURIComponent(gmailWeb)};end`;
+    } else if (
+      !/iPhone|iPad|iPod|Mobi/i.test(agent) &&
+      !(/Macintosh/.test(agent) && navigator.maxTouchPoints > 1)
+    ) {
+      link.href = gmailWeb;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
+  });
+
   const year = document.getElementById('year');
 
   if (year) {

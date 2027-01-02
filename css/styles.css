@@ -314,9 +314,10 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
 }
 .brand--footer .brand__name { font-size: 24px; }
 .footer-nav { display: flex; align-items: center; justify-content: center; gap: clamp(14px, 2vw, 29px); }
-.footer-nav a, .footer-contact { color: rgba(247,245,240,.78); font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-.footer-nav a:hover, .footer-contact:hover { color: #d2b99b; }
-.footer-contact { justify-self: end; }
+.footer-nav a, .footer-contact a { color: rgba(247,245,240,.78); font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.footer-nav a:hover, .footer-contact a:hover { color: #d2b99b; }
+.footer-contact { display: flex; flex-direction: column; align-items: flex-end; justify-self: end; gap: 2px; font-style: normal; }
+.footer-contact a { padding: 5px 0; text-transform: none; letter-spacing: .03em; font-size: 12px; }
 .footer-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; padding-top: 12px; border-top: 1px solid rgba(247,245,240,.2); color: rgba(247,245,240,.62); font-size: 9px; letter-spacing: .035em; }
 
 /* Las secciones mantienen su aspecto mientras la siguiente las cubre. */
@@ -390,7 +391,7 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
   .work-card__caption h3 { font-size: 14px; }
   .work-card__caption p { font-size: 8px; }
   .sample-note { font-size: 8px; }
-  .experience-layout { grid-template-rows: minmax(0,1fr) 113px; }
+  .experience-layout { grid-template-rows: minmax(min-content,1fr) minmax(113px,auto); }
   .experience-main { padding: 30px 20px 12px; }
   .experience-heading { display: block; }
   .experience-heading .display-title { margin-top: 12px; font-size: clamp(36px, 8.8vw, 42px); line-height: 1.02; }
@@ -408,7 +409,7 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
   .brand--footer .brand__name { font-size: 21px; }
   .brand--footer .brand__mark { width: 20px; height: 20px; flex-basis: 20px; }
   .brand--footer .brand__mark span { width: 8px; height: 8px; }
-  .footer-contact { font-size: 8px; }
+  .footer-contact a { font-size: 10px; }
   .footer-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: 14px; padding-bottom: 7px; }
   .footer-nav a { font-size: 8px; letter-spacing: .05em; }
   .footer-bottom { grid-row: 3; padding-top: 7px; font-size: 7px; }
@@ -517,8 +518,8 @@ figure, blockquote, p, h1, h2, h3 { margin: 0; }
   .experience-label { margin-right: 84px; padding-top: 10px; font-size: 11px; }
   .experience-main .eyebrow { font-size: 11px; }
   .testimonial-grid { grid-template-columns: 1.47fr 1fr; margin-top: clamp(20px, 4vh, 36px); padding-top: clamp(20px, 4vh, 37px); }
-  .testimonial--featured blockquote { max-width: 11.2em; font-size: clamp(32px, min(3.5vw, 6vh), 51px); }
-  .testimonial-stack blockquote { max-width: 10.8em; font-size: clamp(23px, min(2vw, 3.6vh), 29px); line-height: 1.1; }
+  .testimonial--featured blockquote { max-width: 14.8em; font-size: clamp(32px, min(3.5vw, 6vh), 51px); }
+  .testimonial-stack blockquote { max-width: 12.8em; font-size: clamp(23px, min(2vw, 3.6vh), 29px); line-height: 1.1; }
   .testimonial-stack { justify-content: flex-start; gap: clamp(18px, 3.2vh, 30px); }
   .testimonial figcaption { font-size: 10px; }
 }
